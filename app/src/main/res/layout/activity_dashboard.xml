@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F9FAFB">
+
+    <!-- Header Panel dengan Info User & Logout -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#3B82F6"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true">
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selamat Datang,"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dashboard MyDataApp"
+                android:textColor="#000000"
+                android:textSize="12sp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:text="Logout"
+            android:backgroundTint="#EF4444"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"/>
+    </RelativeLayout>
+
+    <!-- ScrollView untuk Form Input -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.2"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Form Input Data Mahasiswa"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- NIM -->
+            <EditText
+                android:id="@+id/etNim"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:hint="NIM"
+                android:inputType="number"
+                android:background="@android:drawable/editbox_background"
+                android:paddingLeft="10dp"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="10dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#4B5563"
+                android:importantForAutofill="no"/>
+
+            <!-- Nama Lengkap -->
+            <EditText
+                android:id="@+id/etNama"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:hint="Nama Lengkap"
+                android:inputType="textPersonName"
+                android:background="@android:drawable/editbox_background"
+                android:paddingLeft="10dp"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="10dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#4B5563"
+                android:importantForAutofill="no"/>
+
+            <!-- Program Studi -->
+            <EditText
+                android:id="@+id/etProgramStudi"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:hint="Program Studi"
+                android:inputType="text"
+                android:background="@android:drawable/editbox_background"
+                android:paddingLeft="10dp"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="10dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#4B5563"
+                android:importantForAutofill="no"/>
+
+            <!-- Kelas -->
+            <EditText
+                android:id="@+id/etKelas"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:hint="Kelas"
+                android:inputType="text"
+                android:background="@android:drawable/editbox_background"
+                android:paddingLeft="10dp"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="10dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#4B5563"
+                android:importantForAutofill="no"/>
+
+            <!-- Alamat -->
+            <EditText
+                android:id="@+id/etAlamat"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:hint="Alamat"
+                android:inputType="text"
+                android:background="@android:drawable/editbox_background"
+                android:paddingLeft="10dp"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="10dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#4B5563"
+                android:importantForAutofill="no"/>
+
+            <!-- E-Mail -->
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:hint="E-Mail"
+                android:inputType="textEmailAddress"
+                android:background="@android:drawable/editbox_background"
+                android:paddingLeft="10dp"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="10dp"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:textColorHint="#4B5563"
+                android:importantForAutofill="no"/>
+
+            <!-- Tombol Tambah Data -->
+            <Button
+                android:id="@+id/btnTambah"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tambah Data"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:backgroundTint="#10B981"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="16dp"/>
+                
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#D1D5DB"/>
+
+    <!-- Bagian Output: Daftar Data Mahasiswa -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daftar Data Mahasiswa"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginLeft="8dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <ListView
+            android:id="@+id/listViewData"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="0dp"/>
+            
+    </LinearLayout>
+
+</LinearLayout>
